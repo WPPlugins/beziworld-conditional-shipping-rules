@@ -1,0 +1,1695 @@
+# Copyright (C) 2026 Beziworld
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Beziworld Conditional Shipping Rules for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/beziworld-conditional-shipping-rules\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-11T21:16:00+01:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: beziworld-conditional-shipping-rules\n"
+
+#. Plugin Name of the plugin
+#: beziworld-conditional-shipping-rules.php
+#: src/Plugin.php:259
+#: templates/admin/footer.php:17
+#: templates/admin/tabs/about.php:19
+msgid "Beziworld Conditional Shipping Rules for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: beziworld-conditional-shipping-rules.php
+msgid "https://beziworld.eu/projekty/conditional-shipping-rules"
+msgstr ""
+
+#. Description of the plugin
+#: beziworld-conditional-shipping-rules.php
+msgid "Table rate and conditional shipping costs for WooCommerce: rules on cart value, weight, items, dimensions, classes, products, categories, coupons, roles, time and postcodes, free shipping progress notice, debug mode, import and export."
+msgstr ""
+
+#. Author of the plugin
+#: beziworld-conditional-shipping-rules.php
+msgid "Beziworld"
+msgstr ""
+
+#. Author URI of the plugin
+#: beziworld-conditional-shipping-rules.php
+msgid "https://beziworld.eu/"
+msgstr ""
+
+#: src/Admin/AdminPage.php:98
+#: src/Admin/AdminPage.php:99
+#: templates/admin/header.php:34
+msgid "Conditional Shipping Rules"
+msgstr ""
+
+#: src/Admin/AdminPage.php:117
+#: src/Admin/AdminPage.php:144
+#: templates/admin/tabs/editor.php:30
+#: templates/admin/tabs/methods.php:28
+msgid "Shipping methods"
+msgstr ""
+
+#: src/Admin/AdminPage.php:132
+#: src/Admin/AdminPage.php:165
+msgid "About the author"
+msgstr ""
+
+#: src/Admin/AdminPage.php:148
+msgid "Rule editor"
+msgstr ""
+
+#: src/Admin/AdminPage.php:153
+#: templates/admin/tabs/notice.php:27
+msgid "Free shipping notice"
+msgstr ""
+
+#: src/Admin/AdminPage.php:157
+msgid "Import and export"
+msgstr ""
+
+#: src/Admin/AdminPage.php:161
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/AdminPage.php:219
+#: src/Rules/Calculator.php:169
+#: src/Rules/ConditionRegistry.php:625
+msgid "No shipping class"
+msgstr ""
+
+#: src/Admin/AdminPage.php:257
+msgid "Guest (not logged in)"
+msgstr ""
+
+#: src/Admin/AdminPage.php:367
+#: src/Admin/AdminPage.php:487
+msgid "You are not allowed to manage shipping rules."
+msgstr ""
+
+#. translators: %s: method title.
+#: src/Admin/AdminPage.php:376
+#, php-format
+msgid "Edit: %s"
+msgstr ""
+
+#: src/Admin/AdminPage.php:416
+#: src/Admin/AdminPage.php:433
+#: src/Shipping/MethodRepository.php:160
+#: src/Shipping/MethodRepository.php:189
+#: src/Transfer/Transfer.php:746
+msgid "Locations not covered by your other zones"
+msgstr ""
+
+#: src/Admin/AdminPage.php:499
+#: src/Admin/AdminPage.php:535
+#: src/Rest/Controller.php:252
+#: src/Rest/Controller.php:277
+#: src/Rest/Controller.php:292
+#: src/Rest/Controller.php:308
+#: src/Shipping/MethodRepository.php:232
+#: src/Transfer/Transfer.php:684
+msgid "The shipping method does not exist."
+msgstr ""
+
+#: src/Admin/AdminPage.php:520
+msgid "Shipping method saved."
+msgstr ""
+
+#: src/Admin/AdminPage.php:545
+msgid "Method duplicated. The copy is disabled until you enable it."
+msgstr ""
+
+#: src/Admin/AdminPage.php:552
+msgid "Method enabled."
+msgstr ""
+
+#: src/Admin/AdminPage.php:552
+msgid "Method disabled."
+msgstr ""
+
+#: src/Admin/AdminPage.php:556
+msgid "Method deleted."
+msgstr ""
+
+#: src/Admin/AdminPage.php:574
+#: src/Shipping/MethodConfig.php:95
+#: src/Shipping/TableRateMethod.php:46
+#: src/Shipping/TableRateMethod.php:65
+msgid "Shipping"
+msgstr ""
+
+#: src/Admin/AdminPage.php:584
+msgid "Method added with example rules. Adjust them and save."
+msgstr ""
+
+#: src/Admin/AdminPage.php:598
+msgid "Settings saved."
+msgstr ""
+
+#. translators: %d: number of methods.
+#: src/Admin/AdminPage.php:664
+#, php-format
+msgid "%d shipping method imported."
+msgid_plural "%d shipping methods imported."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/AdminPage.php:678
+msgid "Choose at least one method to copy."
+msgstr ""
+
+#. translators: %d: number of methods.
+#: src/Admin/AdminPage.php:685
+#, php-format
+msgid "%d Flexible Shipping method copied. Compare the results in the cart, then disable the old method."
+msgid_plural "%d Flexible Shipping methods copied. Compare the results in the cart, then disable the old methods."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/ZoneScreen.php:44
+#: src/Shipping/TableRateMethod.php:31
+msgid "Table rate (Beziworld)"
+msgstr ""
+
+#: src/Admin/ZoneScreen.php:46
+msgid "Add the method \"Table rate (Beziworld)\" to this zone, save, then open its rule editor from here or from the method settings."
+msgstr ""
+
+#. translators: %d: number of rules.
+#: src/Admin/ZoneScreen.php:54
+#: src/Shipping/TableRateMethod.php:91
+#, php-format
+msgid "%d rule"
+msgid_plural "%d rules"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/ZoneScreen.php:55
+#: src/Shipping/TableRateMethod.php:94
+msgid "Open the rule editor"
+msgstr ""
+
+#: src/Blocks/StoreApi.php:89
+msgid "Free shipping progress notice."
+msgstr ""
+
+#: src/Blocks/StoreApi.php:95
+msgid "Whether the notice is shown in the cart."
+msgstr ""
+
+#: src/Blocks/StoreApi.php:101
+msgid "Whether the notice is shown in the checkout."
+msgstr ""
+
+#: src/Blocks/StoreApi.php:107
+msgid "Rule debug entries, only for store managers in debug mode."
+msgstr ""
+
+#: src/Front/Debug.php:116
+msgid "disabled"
+msgstr ""
+
+#: src/Front/Debug.php:119
+msgid "not checked (an earlier rule stopped the calculation)"
+msgstr ""
+
+#: src/Front/Debug.php:122
+msgid "does not match"
+msgstr ""
+
+#: src/Front/Debug.php:126
+msgid "matches: hides the method"
+msgstr ""
+
+#: src/Front/Debug.php:128
+msgid "matches: free shipping"
+msgstr ""
+
+#: src/Front/Debug.php:130
+msgid "matches: stops further rules"
+msgstr ""
+
+#: src/Front/Debug.php:132
+msgid "matches"
+msgstr ""
+
+#: src/Front/Debug.php:144
+msgid "A rule hides the method."
+msgstr ""
+
+#: src/Front/Debug.php:145
+msgid "No rule matches, so the method is hidden."
+msgstr ""
+
+#: src/Front/Debug.php:146
+msgid "The method needs a free shipping coupon."
+msgstr ""
+
+#: src/Front/Debug.php:159
+msgid "Free: the cart reaches the free shipping threshold."
+msgstr ""
+
+#: src/Front/Debug.php:160
+msgid "Free: a free shipping coupon is applied."
+msgstr ""
+
+#: src/Front/Debug.php:161
+msgid "Free: a rule makes the method free."
+msgstr ""
+
+#: src/Front/Debug.php:178
+#: src/Shipping/MethodConfig.php:65
+msgid "Items"
+msgstr ""
+
+#: src/Front/Debug.php:179
+#: src/Rules/ConditionRegistry.php:284
+msgid "Weight"
+msgstr ""
+
+#: src/Front/Debug.php:180
+msgid "Value after discounts (incl. tax)"
+msgstr ""
+
+#: src/Front/Debug.php:181
+msgid "Value after discounts (excl. tax)"
+msgstr ""
+
+#: src/Front/Debug.php:182
+#: src/Rules/ConditionRegistry.php:81
+msgid "Destination"
+msgstr ""
+
+#: src/Front/Debug.php:183
+#: templates/admin/tabs/editor.php:204
+msgid "Coupons"
+msgstr ""
+
+#: src/Front/Debug.php:184
+#: src/Rules/ConditionRegistry.php:451
+msgid "Roles"
+msgstr ""
+
+#: src/Front/Debug.php:185
+msgid "Time"
+msgstr ""
+
+#: src/Front/FreeShippingNotice.php:105
+msgid "Continue shopping"
+msgstr ""
+
+#. translators: %s: shipping method name.
+#: src/Front/FreeShippingNotice.php:131
+#, php-format
+msgid "Good news: your order ships free with %s."
+msgstr ""
+
+#. translators: 1: missing amount, 2: shipping method name.
+#: src/Front/FreeShippingNotice.php:135
+#: templates/admin/tabs/notice.php:57
+#, php-format
+msgid "Add %1$s more to your cart to get free shipping with %2$s."
+msgstr ""
+
+#: src/Plugin.php:260
+msgid "Shipping costs are calculated from the contents of the cart and the shipping address (country, postcode and city) entered by the customer, and from the user role of a logged in customer. These data are processed only while the cart and checkout are calculated; the plugin does not store them, does not send them to any external service and does not set cookies."
+msgstr ""
+
+#: src/Plugin.php:290
+msgid "Beziworld Conditional Shipping Rules for WooCommerce needs WooCommerce to be installed and active."
+msgstr ""
+
+#: src/Rest/Controller.php:322
+msgid "Add at least one product to test the method."
+msgstr ""
+
+#: src/Rest/Controller.php:337
+msgid "None of the products was found."
+msgstr ""
+
+#: src/Rules/Calculator.php:287
+msgid "unknown condition"
+msgstr ""
+
+#: src/Rules/Calculator.php:306
+msgid "Not:"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:78
+msgid "Cart"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:79
+#: templates/admin/tabs/editor.php:200
+msgid "Products"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:80
+msgid "Customer"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:82
+msgid "Date and time"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:153
+#: src/Rules/ConditionRegistry.php:588
+msgid "From (inclusive)"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:159
+#: src/Rules/ConditionRegistry.php:593
+msgid "To (inclusive)"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:174
+#: src/Rules/ConditionRegistry.php:394
+#: src/Rules/ConditionRegistry.php:441
+#: src/Rules/ConditionRegistry.php:474
+#: src/Rules/ConditionRegistry.php:506
+msgid "Match"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:177
+msgid "At least one item"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:178
+msgid "Every item"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:179
+msgid "No item"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:233
+msgid "Always"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:242
+#: src/Shipping/MethodConfig.php:67
+#: templates/admin/tabs/editor.php:110
+msgid "Cart value"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:250
+msgid "Value"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:253
+#: src/Rules/ConditionRegistry.php:264
+msgid "As set for the method"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:254
+#: templates/admin/tabs/editor.php:106
+msgid "After discounts"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:255
+#: templates/admin/tabs/editor.php:107
+msgid "Before discounts"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:261
+msgid "Tax"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:265
+#: templates/admin/tabs/editor.php:116
+msgid "Including tax"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:266
+#: templates/admin/tabs/editor.php:117
+msgid "Excluding tax"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:285
+msgid "Number of items"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:285
+msgid "pcs"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:286
+msgid "Number of cart lines"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:287
+msgid "Volume"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:311
+msgid "Largest item dimension"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:318
+msgid "Dimension"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:321
+msgid "Longest side"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:322
+msgid "Length"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:323
+msgid "Width"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:324
+msgid "Height"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:342
+msgid "Length + width + height of the largest item"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:357
+msgid "Dimensional weight"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:365
+msgid "Divisor"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:379
+msgid "Shipping class"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:380
+msgid "Product"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:381
+msgid "Product category"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:382
+msgid "Product tag"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:383
+msgid "Stock status"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:388
+msgid "Coupon"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:397
+msgid "One of these coupons is applied"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:398
+msgid "None of these coupons is applied"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:399
+msgid "Any coupon is applied"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:400
+msgid "No coupon is applied"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:401
+msgid "A free shipping coupon is applied"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:407
+msgid "Coupon codes, comma separated"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:435
+msgid "User role"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:444
+msgid "Has one of the roles"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:445
+msgid "Has none of the roles"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:468
+#: templates/admin/tabs/editor.php:202
+msgid "Postcode"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:477
+msgid "Matches one of the patterns"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:478
+msgid "Matches none of the patterns"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:484
+msgid "Postcodes, one per line: 31-000, 30-*, 30-000...34-999"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:500
+#: templates/admin/tabs/editor.php:203
+msgid "City"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:509
+msgid "Is one of"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:510
+msgid "Is none of"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:516
+msgid "Cities, one per line"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:534
+msgid "Day of the week"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:540
+msgid "Days"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:556
+msgid "Time of the day"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:562
+msgid "From"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:567
+msgid "Until (exclusive)"
+msgstr ""
+
+#: src/Rules/ConditionRegistry.php:582
+msgid "Date"
+msgstr ""
+
+#: src/Shipping/MethodConfig.php:26
+msgid "Sum of all matching rules"
+msgstr ""
+
+#: src/Shipping/MethodConfig.php:27
+msgid "First matching rule"
+msgstr ""
+
+#: src/Shipping/MethodConfig.php:28
+msgid "Lowest matching rule"
+msgstr ""
+
+#: src/Shipping/MethodConfig.php:29
+msgid "Highest matching rule"
+msgstr ""
+
+#: src/Shipping/MethodConfig.php:40
+msgid "Whole package"
+msgstr ""
+
+#: src/Shipping/MethodConfig.php:41
+msgid "Each shipping class separately, then add up"
+msgstr ""
+
+#: src/Shipping/MethodConfig.php:42
+msgid "Each cart line separately, then add up"
+msgstr ""
+
+#. translators: %s: weight unit.
+#: src/Shipping/MethodConfig.php:64
+#, php-format
+msgid "Weight (%s)"
+msgstr ""
+
+#: src/Shipping/MethodConfig.php:66
+msgid "Cart lines"
+msgstr ""
+
+#. translators: %s: dimension unit.
+#: src/Shipping/MethodConfig.php:69
+#, php-format
+msgid "Volume (%s³)"
+msgstr ""
+
+#: src/Shipping/MethodConfig.php:81
+msgid "Add the cost"
+msgstr ""
+
+#: src/Shipping/MethodConfig.php:82
+msgid "Add the cost and stop checking further rules"
+msgstr ""
+
+#: src/Shipping/MethodConfig.php:83
+msgid "Make the method free"
+msgstr ""
+
+#: src/Shipping/MethodConfig.php:84
+msgid "Hide this method"
+msgstr ""
+
+#. translators: %s: weight unit.
+#: src/Shipping/MethodConfig.php:332
+#, php-format
+msgid "Up to 5 %s"
+msgstr ""
+
+#. translators: %s: weight unit.
+#: src/Shipping/MethodConfig.php:348
+#, php-format
+msgid "Over 5 %s"
+msgstr ""
+
+#: src/Shipping/MethodRepository.php:210
+msgid "The shipping zone does not exist."
+msgstr ""
+
+#: src/Shipping/MethodRepository.php:214
+msgid "The shipping method could not be added to the zone."
+msgstr ""
+
+#. translators: %s: name of the copied method or rule.
+#: src/Shipping/MethodRepository.php:236
+#: assets/admin/app.js:708
+#, php-format,js-format
+msgid "%s (copy)"
+msgstr ""
+
+#: src/Shipping/TableRateMethod.php:32
+msgid "Shipping costs calculated from a table of rules: cart value, weight, items, dimensions, shipping classes, products, categories, coupons, roles, time and postcodes."
+msgstr ""
+
+#: src/Shipping/TableRateMethod.php:43
+#: templates/admin/tabs/editor.php:66
+#: templates/admin/tabs/methods.php:101
+msgid "Method title"
+msgstr ""
+
+#: src/Shipping/TableRateMethod.php:45
+msgid "Name of the method shown to customers."
+msgstr ""
+
+#: src/Shipping/TableRateMethod.php:50
+#: templates/admin/tabs/editor.php:74
+msgid "Tax status"
+msgstr ""
+
+#: src/Shipping/TableRateMethod.php:55
+#: templates/admin/tabs/editor.php:70
+msgid "Taxable"
+msgstr ""
+
+#: src/Shipping/TableRateMethod.php:56
+#: templates/admin/tabs/editor.php:71
+msgctxt "Tax status"
+msgid "None"
+msgstr ""
+
+#: src/Shipping/TableRateMethod.php:60
+#: templates/admin/tabs/editor.php:85
+#: templates/admin/tabs/methods.php:47
+#: templates/admin/tabs/transfer.php:100
+msgid "Rules"
+msgstr ""
+
+#: src/Shipping/TableRateMethod.php:95
+msgid "Rules, free shipping, the description for customers and all other options are edited in the Beziworld rule editor. Save this window first when you added the method just now."
+msgstr ""
+
+#: src/Support/View.php:223
+#: templates/admin/tabs/editor.php:60
+msgid "Enabled"
+msgstr ""
+
+#: src/Support/View.php:224
+msgid "Disabled"
+msgstr ""
+
+#: src/Support/View.php:225
+msgid "Free"
+msgstr ""
+
+#: src/Support/View.php:226
+msgid "Info"
+msgstr ""
+
+#: src/Support/View.php:227
+msgid "Error"
+msgstr ""
+
+#: src/Transfer/Transfer.php:172
+msgid "The file is empty."
+msgstr ""
+
+#: src/Transfer/Transfer.php:178
+msgid "The file is not valid JSON."
+msgstr ""
+
+#: src/Transfer/Transfer.php:205
+msgid "The file contains no shipping methods."
+msgstr ""
+
+#: src/Transfer/Transfer.php:238
+#: src/Transfer/Transfer.php:329
+msgid "The file format was not recognised."
+msgstr ""
+
+#: src/Transfer/Transfer.php:285
+msgid "The CSV file has no rows."
+msgstr ""
+
+#: src/Transfer/Transfer.php:290
+#: src/Transfer/Transfer.php:420
+msgid "Imported shipping"
+msgstr ""
+
+#: src/Transfer/Transfer.php:434
+msgid "Flexible Shipping required both the order amount and a coupon for free shipping; the imported method uses the order amount only. Add a coupon condition with the \"free\" action if you need both."
+msgstr ""
+
+#. translators: 1: rule number, 2: cost basis.
+#: src/Transfer/Transfer.php:480
+#, php-format
+msgid "Rule %1$d: the additional cost based on \"%2$s\" has no equivalent and was skipped."
+msgstr ""
+
+#. translators: 1: rule number, 2: condition id.
+#: src/Transfer/Transfer.php:627
+#, php-format
+msgid "Rule %1$d: the condition \"%2$s\" has no equivalent and was skipped."
+msgstr ""
+
+#. translators: %s: shipping class name.
+#: src/Transfer/Transfer.php:664
+#, php-format
+msgid "The shipping class \"%s\" does not exist in this store and was skipped."
+msgstr ""
+
+#. translators: %s: zone name.
+#: src/Transfer/Transfer.php:697
+#, php-format
+msgid "No zone named \"%s\" was found; the method was added to \"Locations not covered by your other zones\"."
+msgstr ""
+
+#: templates/admin/footer.php:18
+msgid "Documentation"
+msgstr ""
+
+#: templates/admin/footer.php:19
+msgid "Support"
+msgstr ""
+
+#: templates/admin/footer.php:23
+msgid "The rule editor and the test calculator need JavaScript."
+msgstr ""
+
+#. translators: %s: theme name (Dark, Light or Auto).
+#: templates/admin/header.php:43
+#: templates/admin/header.php:48
+#, php-format
+msgid "Theme: %s"
+msgstr ""
+
+#. translators: %s: theme name (Dark, Light or Auto).
+#: templates/admin/header.php:44
+#: templates/admin/header.php:48
+msgid "Dark"
+msgstr ""
+
+#: templates/admin/header.php:45
+msgid "Light"
+msgstr ""
+
+#: templates/admin/header.php:46
+msgid "Auto"
+msgstr ""
+
+#: templates/admin/header.php:54
+msgid "Conditional Shipping Rules sections"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: templates/admin/tabs/about.php:24
+#, php-format
+msgid "%s is designed, built and maintained by Beziworld, a software studio from Poland."
+msgstr ""
+
+#: templates/admin/tabs/about.php:29
+msgid "Author"
+msgstr ""
+
+#: templates/admin/tabs/about.php:37
+msgid "Visit beziworld.eu"
+msgstr ""
+
+#: templates/admin/tabs/about.php:38
+msgid "Plugin page"
+msgstr ""
+
+#: templates/admin/tabs/about.php:42
+msgid "Support the development"
+msgstr ""
+
+#: templates/admin/tabs/about.php:43
+msgid "The plugin is free and stays free. If it saves you time, you can support its further development with a voluntary bank transfer. It is entirely optional and does not unlock any features."
+msgstr ""
+
+#: templates/admin/tabs/about.php:45
+msgid "Recipient"
+msgstr ""
+
+#: templates/admin/tabs/about.php:47
+msgid "Account number"
+msgstr ""
+
+#: templates/admin/tabs/about.php:48
+msgid "Copied"
+msgstr ""
+
+#: templates/admin/tabs/about.php:48
+#: templates/admin/tabs/transfer.php:97
+msgid "Copy"
+msgstr ""
+
+#: templates/admin/tabs/about.php:49
+msgid "IBAN / SWIFT (transfers from abroad)"
+msgstr ""
+
+#: templates/admin/tabs/about.php:51
+msgid "Transfer title"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: templates/admin/tabs/about.php:55
+#, php-format
+msgid "Support for %s"
+msgstr ""
+
+#: templates/admin/tabs/about.php:59
+msgid "Thank you. Every contribution goes into maintenance, compatibility updates and new features."
+msgstr ""
+
+#: templates/admin/tabs/editor.php:29
+msgid "Choose a method to edit"
+msgstr ""
+
+#. translators: %s: zone name.
+#: templates/admin/tabs/editor.php:53
+#, php-format
+msgid "Zone: %s"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:56
+#: templates/admin/tabs/methods.php:44
+#: templates/admin/tabs/transfer.php:68
+#: templates/admin/tabs/transfer.php:98
+msgid "Method"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:61
+msgid "Open the zone"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:66
+msgid "Shown to customers next to the price."
+msgstr ""
+
+#: templates/admin/tabs/editor.php:76
+msgid "Delivery time"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:76
+msgid "For example: 1 to 2 business days."
+msgstr ""
+
+#: templates/admin/tabs/editor.php:77
+msgid "Description for customers"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:77
+msgid "Shown below the method in the cart and checkout, classic and block."
+msgstr ""
+
+#: templates/admin/tabs/editor.php:86
+msgid "Rule table"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:87
+msgid "A rule applies when its conditions match the package. Drag rules to change their order, switch them off without deleting them, duplicate them to build tables quickly. Ranges include both ends."
+msgstr ""
+
+#: templates/admin/tabs/editor.php:92
+msgid "When several rules match"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:93
+msgid "Calculate for"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:93
+msgid "Per class and per line add up the cost of every part, like separate shipments."
+msgstr ""
+
+#: templates/admin/tabs/editor.php:97
+msgid "Hide the method"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:98
+msgid "Show it with cost 0 plus the handling fee"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:101
+msgid "When no rule matches"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:111
+msgid "Used by the cart value condition, percentage costs and the free shipping threshold."
+msgstr ""
+
+#: templates/admin/tabs/editor.php:120
+msgid "Cart value tax"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:125
+msgid "The rule table needs JavaScript. All other settings can be saved without it."
+msgstr ""
+
+#: templates/admin/tabs/editor.php:127
+msgid "Add rule"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:128
+msgid "Collapse all"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:129
+msgid "Expand all"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:135
+msgid "Free shipping"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:136
+msgid "When the method is free"
+msgstr ""
+
+#. translators: %s: currency symbol.
+#: templates/admin/tabs/editor.php:140
+#, php-format
+msgid "Free from cart value (%s)"
+msgstr ""
+
+#. translators: %s: currency symbol.
+#: templates/admin/tabs/editor.php:140
+msgid "Leave empty for no threshold. Rules that hide the method still apply."
+msgstr ""
+
+#: templates/admin/tabs/editor.php:141
+msgid "Title when free"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:141
+msgid "Optional, for example: Free delivery."
+msgstr ""
+
+#: templates/admin/tabs/editor.php:145
+msgid "Keep all methods"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:146
+msgid "Hide all other methods"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:147
+msgid "Hide other methods except local pickup"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:150
+msgid "When this method is free"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:156
+msgid "Free with a free shipping coupon"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:157
+msgid "Show only with a free shipping coupon"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:158
+msgid "Use this threshold in the free shipping notice"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:164
+msgid "Final cost"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:165
+msgid "Fees, limits and rounding"
+msgstr ""
+
+#. translators: %s: currency symbol.
+#: templates/admin/tabs/editor.php:169
+#, php-format
+msgid "Handling fee (%s)"
+msgstr ""
+
+#. translators: %s: currency symbol.
+#: templates/admin/tabs/editor.php:169
+msgid "Added to every calculation."
+msgstr ""
+
+#. translators: %s: currency symbol.
+#: templates/admin/tabs/editor.php:171
+#, php-format
+msgid "Minimum cost (%s)"
+msgstr ""
+
+#. translators: %s: currency symbol.
+#: templates/admin/tabs/editor.php:173
+#, php-format
+msgid "Maximum cost (%s)"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:177
+msgid "No rounding"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:178
+msgid "Round up"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:179
+msgid "Round down"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:180
+msgid "Round to nearest"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:183
+msgid "Rounding"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:185
+msgid "Rounding step"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:185
+msgid "For example 0.5 or 1."
+msgstr ""
+
+#: templates/admin/tabs/editor.php:189
+msgid "Costs entered in the rules include tax"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:195
+msgid "Test"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:196
+msgid "Try the rules before saving"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:197
+msgid "Calculates the cost of the current, unsaved rules for products and an address and explains every rule. Coupon discounts are not applied to the cart value here; free shipping coupons are recognised."
+msgstr ""
+
+#: templates/admin/tabs/editor.php:200
+msgid "Product ids or SKUs with quantity, for example: 12:2, ABC-1"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:201
+msgid "Country"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:209
+msgid "Customer role"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:212
+msgid "Calculate"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:217
+msgid "All methods"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:218
+msgid "Rules as CSV"
+msgstr ""
+
+#: templates/admin/tabs/editor.php:219
+msgid "Save method"
+msgstr ""
+
+#: templates/admin/tabs/methods.php:29
+msgid "Table rate methods in your shipping zones"
+msgstr ""
+
+#: templates/admin/tabs/methods.php:30
+msgid "Every zone can hold any number of table rate methods, for example a courier and a pallet service. Each method has its own rule table, free shipping threshold and texts for customers."
+msgstr ""
+
+#: templates/admin/tabs/methods.php:36
+msgid "No table rate methods yet"
+msgstr ""
+
+#: templates/admin/tabs/methods.php:37
+msgid "Choose a shipping zone below to add the first method. It starts with example weight rules you can adjust."
+msgstr ""
+
+#: templates/admin/tabs/methods.php:45
+#: templates/admin/tabs/transfer.php:66
+#: templates/admin/tabs/transfer.php:99
+msgid "Zone"
+msgstr ""
+
+#: templates/admin/tabs/methods.php:46
+msgid "Status"
+msgstr ""
+
+#: templates/admin/tabs/methods.php:48
+msgid "Free from"
+msgstr ""
+
+#: templates/admin/tabs/methods.php:49
+msgid "Actions"
+msgstr ""
+
+#: templates/admin/tabs/methods.php:72
+msgid "Edit rules"
+msgstr ""
+
+#: templates/admin/tabs/methods.php:73
+msgid "Duplicate"
+msgstr ""
+
+#: templates/admin/tabs/methods.php:74
+msgid "Export (JSON)"
+msgstr ""
+
+#: templates/admin/tabs/methods.php:76
+msgid "Disable"
+msgstr ""
+
+#: templates/admin/tabs/methods.php:78
+msgid "Enable"
+msgstr ""
+
+#: templates/admin/tabs/methods.php:80
+msgid "Delete this shipping method and its rules?"
+msgstr ""
+
+#: templates/admin/tabs/methods.php:80
+msgid "Delete"
+msgstr ""
+
+#: templates/admin/tabs/methods.php:93
+msgid "New method"
+msgstr ""
+
+#: templates/admin/tabs/methods.php:94
+msgid "Add a table rate method to a zone"
+msgstr ""
+
+#: templates/admin/tabs/methods.php:100
+msgid "Shipping zone"
+msgstr ""
+
+#. translators: 1: missing amount, 2: shipping method name.
+#: templates/admin/tabs/methods.php:101
+#: templates/admin/tabs/notice.php:57
+msgid "Courier"
+msgstr ""
+
+#: templates/admin/tabs/methods.php:104
+msgid "Add method"
+msgstr ""
+
+#: templates/admin/tabs/methods.php:106
+msgid "You can also add \"Table rate (Beziworld)\" on the WooCommerce shipping zone screen; its settings window links here."
+msgstr ""
+
+#: templates/admin/tabs/methods.php:109
+msgid "Automation"
+msgstr ""
+
+#: templates/admin/tabs/methods.php:110
+msgid "WP-CLI and REST API"
+msgstr ""
+
+#: templates/admin/tabs/methods.php:111
+msgid "Manage and test methods from scripts and deployments:"
+msgstr ""
+
+#: templates/admin/tabs/notice.php:28
+msgid "Where customers see how much is missing"
+msgstr ""
+
+#: templates/admin/tabs/notice.php:29
+msgid "The notice uses the free shipping thresholds of the table rate methods available for the address of the customer. It is computed from the cart on every update and never stored in the session."
+msgstr ""
+
+#: templates/admin/tabs/notice.php:32
+msgid "Show the free shipping notice"
+msgstr ""
+
+#: templates/admin/tabs/notice.php:33
+msgid "Cart (classic and block)"
+msgstr ""
+
+#: templates/admin/tabs/notice.php:34
+msgid "Checkout (classic and block)"
+msgstr ""
+
+#: templates/admin/tabs/notice.php:35
+msgid "Mini cart widget"
+msgstr ""
+
+#: templates/admin/tabs/notice.php:36
+msgid "Message after adding a product to the cart"
+msgstr ""
+
+#: templates/admin/tabs/notice.php:37
+msgid "Progress bar"
+msgstr ""
+
+#: templates/admin/tabs/notice.php:38
+msgid "\"Continue shopping\" link"
+msgstr ""
+
+#: templates/admin/tabs/notice.php:43
+msgid "Texts"
+msgstr ""
+
+#: templates/admin/tabs/notice.php:44
+msgid "Your own wording"
+msgstr ""
+
+#: templates/admin/tabs/notice.php:45
+msgid "Leave empty to use the built-in texts, which follow the language of the store and the customer. Placeholders: {remaining}, {threshold}, {method}."
+msgstr ""
+
+#: templates/admin/tabs/notice.php:48
+msgid "While below the threshold"
+msgstr ""
+
+#: templates/admin/tabs/notice.php:48
+msgid "Add {remaining} more to get free shipping."
+msgstr ""
+
+#: templates/admin/tabs/notice.php:49
+msgid "When free shipping is reached"
+msgstr ""
+
+#: templates/admin/tabs/notice.php:49
+msgid "Your order ships free."
+msgstr ""
+
+#: templates/admin/tabs/notice.php:66
+#: templates/admin/tabs/settings.php:61
+msgid "Save settings"
+msgstr ""
+
+#: templates/admin/tabs/settings.php:27
+msgid "Debug mode"
+msgstr ""
+
+#: templates/admin/tabs/settings.php:28
+msgid "See why each rule matched"
+msgstr ""
+
+#: templates/admin/tabs/settings.php:29
+msgid "Shows a panel in the cart and checkout (classic and block) with every rule, every condition and the values they looked at. Only users who can manage the rules see it; customers never do. Rates are recalculated on every request while it is on."
+msgstr ""
+
+#: templates/admin/tabs/settings.php:30
+msgid "Enable debug mode for store managers"
+msgstr ""
+
+#: templates/admin/tabs/settings.php:33
+msgid "Storefront"
+msgstr ""
+
+#: templates/admin/tabs/settings.php:34
+msgid "Method details and currencies"
+msgstr ""
+
+#: templates/admin/tabs/settings.php:36
+msgid "Show description and delivery time below the method in the classic cart and checkout"
+msgstr ""
+
+#: templates/admin/tabs/settings.php:43
+msgid "Convert with the active currency switcher"
+msgstr ""
+
+#: templates/admin/tabs/settings.php:44
+msgid "Do not convert"
+msgstr ""
+
+#: templates/admin/tabs/settings.php:47
+msgid "Amounts in other currencies"
+msgstr ""
+
+#: templates/admin/tabs/settings.php:48
+msgid "Costs and thresholds are entered in the store currency. WPML WooCommerce Multilingual, Aelia, FOX and CURCY are detected; other switchers can use the bwts/currency_rate filter."
+msgstr ""
+
+#: templates/admin/tabs/settings.php:54
+msgid "Data and uninstall"
+msgstr ""
+
+#: templates/admin/tabs/settings.php:55
+msgid "When the plugin is deleted"
+msgstr ""
+
+#: templates/admin/tabs/settings.php:56
+msgid "Switch this off to also remove the table rate methods from the shipping zones and delete their rules and the settings of the plugin."
+msgstr ""
+
+#: templates/admin/tabs/settings.php:57
+msgid "Keep methods and rules when the plugin is deleted"
+msgstr ""
+
+#: templates/admin/tabs/transfer.php:29
+msgid "Export"
+msgstr ""
+
+#: templates/admin/tabs/transfer.php:30
+msgid "Download methods and rules"
+msgstr ""
+
+#: templates/admin/tabs/transfer.php:31
+msgid "JSON keeps every setting of the methods with their zones, for backups and moving between stores. CSV holds the rules, one per row, for spreadsheets."
+msgstr ""
+
+#: templates/admin/tabs/transfer.php:33
+msgid "All methods (JSON)"
+msgstr ""
+
+#: templates/admin/tabs/transfer.php:34
+msgid "All rules (CSV)"
+msgstr ""
+
+#: templates/admin/tabs/transfer.php:39
+#: templates/admin/tabs/transfer.php:75
+msgid "Import"
+msgstr ""
+
+#: templates/admin/tabs/transfer.php:40
+msgid "Upload or paste a file"
+msgstr ""
+
+#: templates/admin/tabs/transfer.php:41
+msgid "Accepts the JSON and CSV files of this plugin and the Flexible Shipping formats: the rules table JSON from its Export or Copy button, its method JSON export and its CSV."
+msgstr ""
+
+#: templates/admin/tabs/transfer.php:47
+msgid "File"
+msgstr ""
+
+#: templates/admin/tabs/transfer.php:50
+msgid "Choose a JSON or CSV file"
+msgstr ""
+
+#: templates/admin/tabs/transfer.php:51
+msgid "No file chosen"
+msgstr ""
+
+#: templates/admin/tabs/transfer.php:55
+msgid "Or paste the content"
+msgstr ""
+
+#: templates/admin/tabs/transfer.php:59
+msgid "Add as new methods to a zone"
+msgstr ""
+
+#: templates/admin/tabs/transfer.php:60
+msgid "Add to the zones named in the export"
+msgstr ""
+
+#: templates/admin/tabs/transfer.php:61
+msgid "Replace the settings of an existing method"
+msgstr ""
+
+#: templates/admin/tabs/transfer.php:64
+msgid "Import as"
+msgstr ""
+
+#: templates/admin/tabs/transfer.php:73
+msgid "Enable new methods right away"
+msgstr ""
+
+#: templates/admin/tabs/transfer.php:81
+msgid "Migration"
+msgstr ""
+
+#: templates/admin/tabs/transfer.php:82
+msgid "Move from Flexible Shipping"
+msgstr ""
+
+#: templates/admin/tabs/transfer.php:83
+msgid "Copies Flexible Shipping methods of your zones, with their rules, free shipping threshold and limits, into table rate methods in the same zones. Flexible Shipping does not need to be active. The copies start disabled, so you can compare both in the cart before switching; nothing in Flexible Shipping is changed."
+msgstr ""
+
+#: templates/admin/tabs/transfer.php:86
+msgid "No Flexible Shipping methods found"
+msgstr ""
+
+#: templates/admin/tabs/transfer.php:87
+msgid "If your rules are in another store, export them there with the Export button of the Flexible Shipping rules table and import the file above."
+msgstr ""
+
+#: templates/admin/tabs/transfer.php:116
+msgid "Enable the copies right away"
+msgstr ""
+
+#: templates/admin/tabs/transfer.php:118
+msgid "Copy the selected methods"
+msgstr ""
+
+#: templates/front/debug.php:21
+#: assets/front/blocks.js:99
+msgid "Shipping rules debug (visible only to store managers)"
+msgstr ""
+
+#: templates/front/debug.php:23
+msgid "No table rate method was calculated for this cart. Check that the shipping zone of the address contains an enabled table rate method."
+msgstr ""
+
+#: templates/front/debug.php:32
+#: assets/front/blocks.js:61
+msgid "not available"
+msgstr ""
+
+#. translators: %d: rule number.
+#: templates/front/debug.php:55
+#: assets/admin/app.js:831
+#, php-format,js-format
+msgid "Rule %d"
+msgstr ""
+
+#: assets/admin/app.js:281
+msgid "Search for a product"
+msgstr ""
+
+#: assets/admin/app.js:281
+msgid "Choose"
+msgstr ""
+
+#: assets/admin/app.js:311
+msgid "Condition"
+msgstr ""
+
+#: assets/admin/app.js:361
+msgid "Reverse the condition: the rule applies when it does not match."
+msgstr ""
+
+#: assets/admin/app.js:361
+#: assets/admin/app.js:610
+msgid "not"
+msgstr ""
+
+#: assets/admin/app.js:362
+msgid "Remove condition"
+msgstr ""
+
+#: assets/admin/app.js:392
+msgid "Always matches."
+msgstr ""
+
+#: assets/admin/app.js:411
+msgid "Add"
+msgstr ""
+
+#: assets/admin/app.js:412
+msgid "for every"
+msgstr ""
+
+#: assets/admin/app.js:413
+msgid "of"
+msgstr ""
+
+#: assets/admin/app.js:416
+msgid "counting"
+msgstr ""
+
+#: assets/admin/app.js:419
+msgid "every started unit"
+msgstr ""
+
+#: assets/admin/app.js:420
+msgid "full units only"
+msgstr ""
+
+#: assets/admin/app.js:421
+msgid "proportionally"
+msgstr ""
+
+#: assets/admin/app.js:428
+msgid "above"
+msgstr ""
+
+#: assets/admin/app.js:429
+msgid "Remove cost"
+msgstr ""
+
+#: assets/admin/app.js:461
+msgid "Drag to reorder"
+msgstr ""
+
+#: assets/admin/app.js:464
+msgid "Rule name (optional)"
+msgstr ""
+
+#: assets/admin/app.js:464
+msgid "Rule name"
+msgstr ""
+
+#: assets/admin/app.js:469
+msgid "On"
+msgstr ""
+
+#: assets/admin/app.js:472
+msgid "Move up"
+msgstr ""
+
+#: assets/admin/app.js:473
+msgid "Move down"
+msgstr ""
+
+#: assets/admin/app.js:474
+msgid "Duplicate rule"
+msgstr ""
+
+#: assets/admin/app.js:475
+msgid "Delete rule"
+msgstr ""
+
+#: assets/admin/app.js:477
+#: assets/admin/app.js:737
+msgid "Hide"
+msgstr ""
+
+#: assets/admin/app.js:492
+msgid "Conditions"
+msgstr ""
+
+#: assets/admin/app.js:495
+msgid "all must match"
+msgstr ""
+
+#: assets/admin/app.js:496
+msgid "any may match"
+msgstr ""
+
+#: assets/admin/app.js:499
+msgid "How conditions combine"
+msgstr ""
+
+#: assets/admin/app.js:510
+msgid "Add condition"
+msgstr ""
+
+#: assets/admin/app.js:515
+msgid "Cost"
+msgstr ""
+
+#: assets/admin/app.js:518
+msgid "Fixed cost"
+msgstr ""
+
+#: assets/admin/app.js:519
+msgid "Percentage of cart value"
+msgstr ""
+
+#: assets/admin/app.js:520
+msgid "Minimum"
+msgstr ""
+
+#: assets/admin/app.js:521
+msgid "Maximum"
+msgstr ""
+
+#: assets/admin/app.js:531
+msgid "Add per unit cost"
+msgstr ""
+
+#: assets/admin/app.js:533
+msgid "Then"
+msgstr ""
+
+#. translators: %d: number of per unit costs.
+#: assets/admin/app.js:621
+#, js-format
+msgid "%d per unit cost"
+msgstr ""
+
+#: assets/admin/app.js:639
+msgid "No rules yet. Without rules the method is hidden or free, depending on the setting above."
+msgstr ""
+
+#: assets/admin/app.js:712
+msgid "Delete this rule?"
+msgstr ""
+
+#: assets/admin/app.js:737
+msgid "Show"
+msgstr ""
+
+#. translators: %s: shipping cost.
+#: assets/admin/app.js:810
+#, js-format
+msgid "Cost: %s"
+msgstr ""
+
+#: assets/admin/app.js:810
+msgid "The method is not available for this cart."
+msgstr ""
+
+#: assets/admin/app.js:864
+msgid "Calculating..."
+msgstr ""
+
+#: assets/admin/app.js:880
+msgid "The calculation failed."
+msgstr ""
+
+#: assets/front/blocks.js:67
+msgid "Rule"
+msgstr ""

@@ -1,0 +1,507 @@
+/*
+ * Beziworld Conditional Shipping Rules: screen-specific layout on top of the
+ * Beziworld Admin UI kit (beziworld-admin-ui.css). Only kit tokens are used,
+ * so the dark, light and auto themes work without extra rules.
+ */
+
+/* Kit components set display, which would override the hidden attribute. */
+.bwts [hidden] {
+	display: none !important;
+}
+
+/* The kit root fills the content area; the .wrap margins would frame it in grey. */
+.wrap.bwts-wrap {
+	margin: 0;
+}
+
+.bwts .bw-fields {
+	grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+}
+
+.bwts .bw-card + .bw-card,
+.bwts .bw-card + .bw-grid,
+.bwts .bw-grid + .bw-card,
+.bwts .bw-grid + .bw-grid {
+	margin-top: var(--bw-space-4);
+}
+
+.bwts .bw-grid > .bw-card {
+	margin-top: 0;
+}
+
+.bwts .bwts-muted {
+	color: var(--bw-faint);
+	font-size: 12.5px;
+}
+
+.bwts .bwts-gap {
+	margin-top: var(--bw-space-4);
+}
+
+.bwts .bwts-subtitle {
+	margin: var(--bw-space-3) 0 var(--bw-space-2);
+	font-weight: 700;
+	color: var(--bw-ink);
+}
+
+.bwts .bwts-code {
+	margin: 0;
+	padding: var(--bw-space-3) var(--bw-space-4);
+	border: 1px solid var(--bw-line);
+	border-radius: var(--bw-radius-sm);
+	background: var(--bw-surface-2);
+	color: var(--bw-ink);
+	font: 13px/1.6 var(--bw-mono);
+	white-space: pre-wrap;
+}
+
+.bwts .bwts-toggles {
+	display: flex;
+	flex-direction: column;
+	gap: var(--bw-space-3);
+	margin-top: var(--bw-space-3);
+}
+
+.bwts .bwts-notice-details {
+	margin: var(--bw-space-2) 0 0 1.2em;
+	list-style: disc;
+}
+
+/* File picker: the native control stays focusable and keyboard operable but is drawn by the label button. */
+
+.bwts .bwts-file {
+	position: relative;
+	display: inline-flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--bw-space-3);
+	max-width: 100%;
+}
+
+.bwts .bwts-file__input {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	opacity: 0;
+	overflow: hidden;
+	clip-path: inset(50%);
+}
+
+.bwts .bwts-file__button {
+	cursor: pointer;
+}
+
+.bwts .bwts-file__input:focus-visible + .bwts-file__button {
+	box-shadow: var(--bw-focus);
+}
+
+.bwts .bwts-file__name {
+	overflow: hidden;
+	max-width: 320px;
+	color: var(--bw-muted);
+	font-size: 13px;
+	white-space: nowrap;
+	text-overflow: ellipsis;
+}
+
+/* Method list */
+
+.bwts .bwts-methods td {
+	vertical-align: middle;
+}
+
+.bwts .bwts-method-name {
+	font-weight: 700;
+	font-size: 14.5px;
+}
+
+.bwts .bwts-col-actions {
+	text-align: right;
+}
+
+.bwts .bwts-row-actions {
+	display: inline-flex;
+	flex-wrap: nowrap;
+	justify-content: flex-end;
+	gap: 6px;
+}
+
+/* Rule editor */
+
+.bwts .bwts-rules {
+	display: flex;
+	flex-direction: column;
+	gap: var(--bw-space-3);
+	margin-top: var(--bw-space-4);
+}
+
+.bwts .bwts-rule {
+	border: 1px solid var(--bw-line-strong);
+	border-radius: var(--bw-radius);
+	background: var(--bw-surface-2);
+}
+
+.bwts .bwts-rule.is-off {
+	opacity: .62;
+}
+
+.bwts .bwts-rule.is-dragging {
+	outline: 2px dashed var(--bw-focus);
+}
+
+.bwts .bwts-rule__head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--bw-space-2) var(--bw-space-3);
+	padding: var(--bw-space-2) var(--bw-space-3);
+	border-bottom: 1px solid var(--bw-line);
+}
+
+.bwts .bwts-rule.is-collapsed .bwts-rule__head {
+	border-bottom: 0;
+}
+
+.bwts .bwts-rule.is-collapsed .bwts-rule__body {
+	display: none;
+}
+
+.bwts .bwts-rule__grip {
+	display: inline-flex;
+	cursor: grab;
+	color: var(--bw-faint);
+}
+
+.bwts .bwts-rule__number {
+	min-width: 2.2em;
+	color: var(--bw-muted);
+	font: 600 12.5px/1 var(--bw-mono);
+}
+
+.bwts .bwts-rule__label {
+	flex: 0 1 220px;
+	min-width: 140px;
+}
+
+.bwts .bwts-rule__summary {
+	flex: 1 1 200px;
+	min-width: 0;
+	overflow: hidden;
+	color: var(--bw-muted);
+	font-size: 12.5px;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.bwts .bwts-rule__actions {
+	display: inline-flex;
+	gap: 4px;
+}
+
+.bwts .bwts-rule__body {
+	display: grid;
+	grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+	gap: var(--bw-space-4);
+	padding: var(--bw-space-3);
+}
+
+.bwts .bwts-rule__section {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: var(--bw-space-2);
+	min-width: 0;
+}
+
+.bwts .bwts-rule__section-head {
+	display: flex;
+	align-items: center;
+	gap: var(--bw-space-2);
+	width: 100%;
+}
+
+.bwts .bwts-rule__section-title {
+	font-weight: 700;
+	color: var(--bw-ink);
+}
+
+.bwts .bwts-inline-select {
+	width: auto;
+	min-width: 0;
+	height: var(--bw-control-h-sm);
+}
+
+.bwts .bwts-conditions,
+.bwts .bwts-steps {
+	display: flex;
+	flex-direction: column;
+	gap: var(--bw-space-2);
+	width: 100%;
+}
+
+.bwts .bwts-condition,
+.bwts .bwts-step {
+	padding: var(--bw-space-2);
+	border: 1px solid var(--bw-line);
+	border-radius: var(--bw-radius-sm);
+	background: var(--bw-surface);
+}
+
+.bwts .bwts-condition__head {
+	display: flex;
+	align-items: center;
+	gap: var(--bw-space-2);
+}
+
+.bwts .bwts-condition__head .bw-select {
+	flex: 1 1 auto;
+}
+
+.bwts .bwts-negate {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	color: var(--bw-muted);
+	font-size: 12.5px;
+	white-space: nowrap;
+}
+
+.bwts .bwts-condition__fields,
+.bwts .bwts-step,
+.bwts .bwts-cost-grid {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-end;
+	gap: var(--bw-space-2);
+	margin-top: var(--bw-space-2);
+}
+
+.bwts .bwts-step {
+	margin-top: 0;
+}
+
+.bwts .bwts-cost-grid {
+	margin-top: 0;
+	width: 100%;
+}
+
+.bwts .bwts-mini {
+	display: flex;
+	flex: 1 1 130px;
+	flex-direction: column;
+	gap: 4px;
+	min-width: 110px;
+}
+
+.bwts .bwts-mini--wide {
+	flex-basis: 100%;
+}
+
+.bwts .bwts-mini--action {
+	flex: 0 0 auto;
+	width: 100%;
+}
+
+.bwts .bwts-mini__label {
+	color: var(--bw-muted);
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.bwts .bwts-unit {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.bwts .bwts-unit .bw-input {
+	min-width: 0;
+}
+
+.bwts .bwts-unit__text {
+	color: var(--bw-faint);
+	font-size: 12px;
+	white-space: nowrap;
+}
+
+.bwts .bwts-cost-grid .bwts-mini {
+	flex: 1 1 90px;
+	min-width: 90px;
+}
+
+.bwts .bwts-rule.is-nocost .bwts-cost-grid,
+.bwts .bwts-rule.is-nocost .bwts-steps,
+.bwts .bwts-rule.is-nocost .bwts-add-step {
+	display: none;
+}
+
+.bwts .bwts-no-rules {
+	margin: 0;
+}
+
+/* Enhanced selects of WooCommerce inside the kit */
+
+.bwts .select2-container {
+	width: 100% !important;
+	min-width: 0;
+}
+
+.bwts .select2-container--default .select2-selection--multiple {
+	min-height: var(--bw-control-h);
+	border: 1px solid var(--bw-line-strong);
+	border-radius: var(--bw-radius-sm);
+	background: var(--bw-surface-solid);
+}
+
+.bwts .select2-container--default .select2-selection--multiple .select2-selection__choice {
+	border-color: var(--bw-line-strong);
+	background: var(--bw-surface-2);
+	color: var(--bw-ink);
+}
+
+.bwts .select2-container--default .select2-search--inline .select2-search__field {
+	color: var(--bw-ink);
+}
+
+/* Tester */
+
+.bwts .bwts-test-result:empty {
+	display: none;
+}
+
+.bwts .bwts-test-result {
+	margin-top: var(--bw-space-3);
+	padding: var(--bw-space-3) var(--bw-space-4);
+	border: 1px solid var(--bw-line);
+	border-radius: var(--bw-radius-sm);
+	background: var(--bw-surface-2);
+	color: var(--bw-ink);
+}
+
+.bwts .bwts-test-result__head {
+	margin: 0 0 var(--bw-space-2);
+	font-size: 16px;
+	font-weight: 700;
+}
+
+.bwts .bwts-facts {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px 16px;
+	margin: 0 0 var(--bw-space-2);
+	padding: 0;
+	color: var(--bw-muted);
+	font-size: 12.5px;
+	list-style: none;
+}
+
+.bwts .bwts-trace {
+	margin: 0 0 0 1.4em;
+}
+
+.bwts .bwts-trace li {
+	margin: 2px 0;
+}
+
+.bwts .bwts-trace > li.is-match {
+	color: var(--bw-ink);
+	font-weight: 600;
+}
+
+.bwts .bwts-trace ul {
+	margin: 2px 0 6px 1.2em;
+	font-weight: 400;
+	list-style: none;
+}
+
+.bwts .bwts-trace .is-ok {
+	color: var(--bw-mint);
+}
+
+.bwts .bwts-trace .is-fail {
+	color: var(--bw-muted);
+}
+
+/* Notice preview */
+
+.bwts .bwts-preview {
+	margin-top: var(--bw-space-4);
+}
+
+.bwts .bwts-preview__notice {
+	padding: var(--bw-space-3) var(--bw-space-4);
+	border: 1px solid var(--bw-line);
+	border-left: 4px solid var(--bw-mint);
+	border-radius: var(--bw-radius-sm);
+	background: var(--bw-surface-2);
+	color: var(--bw-ink);
+}
+
+.bwts .bwts-preview__notice p {
+	margin: 0;
+}
+
+.bwts .bwts-preview__bar {
+	height: 8px;
+	margin-top: var(--bw-space-2);
+	overflow: hidden;
+	border-radius: 4px;
+	background: var(--bw-line);
+}
+
+.bwts .bwts-preview__bar span {
+	display: block;
+	height: 100%;
+	background: var(--bw-mint);
+}
+
+/* About */
+
+.bwts .bwts-about-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+	gap: var(--bw-space-4);
+	margin-top: var(--bw-space-4);
+}
+
+.bwts .bwts-about-grid .bw-card {
+	margin-top: 0;
+}
+
+.bwts .bwts-about-address {
+	font-style: normal;
+	line-height: 1.8;
+}
+
+.bwts .bwts-about-bank {
+	display: grid;
+	grid-template-columns: max-content 1fr;
+	gap: 8px 16px;
+	margin: 12px 0;
+}
+
+.bwts .bwts-about-bank dt {
+	color: var(--bw-muted);
+	font-weight: 600;
+}
+
+.bwts .bwts-about-bank dd {
+	margin: 0;
+}
+
+@media (max-width: 1100px) {
+	.bwts .bwts-rule__body {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+@media (max-width: 782px) {
+	.bwts .bwts-col-actions {
+		text-align: left;
+	}
+
+	.bwts .bwts-rule__summary {
+		flex-basis: 100%;
+		order: 10;
+	}
+}
