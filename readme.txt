@@ -2,9 +2,9 @@
 Contributors: beziworld
 Tags: woocommerce, shipping, table rate shipping, conditional shipping, free shipping
 Requires at least: 6.6
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -122,10 +122,16 @@ The plugin calculates shipping costs from the cart and the shipping address (cou
 
 == Changelog ==
 
+= 1.0.1 =
+* Polish and German translations included: the admin screens, the shipping zone screen, the cart and checkout messages and the blocks follow the site language. Language packs from translate.wordpress.org take precedence when available.
+
 = 1.0.0 =
 * First release.
 
 == Upgrade Notice ==
+
+= 1.0.1 =
+Adds the Polish and German translations.
 
 = 1.0.0 =
 First release.

@@ -3,7 +3,7 @@
  * Plugin Name:          Beziworld Conditional Shipping Rules for WooCommerce
  * Plugin URI:           https://beziworld.eu/projekty/conditional-shipping-rules
  * Description:          Table rate and conditional shipping costs for WooCommerce: rules on cart value, weight, items, dimensions, classes, products, categories, coupons, roles, time and postcodes, free shipping progress notice, debug mode, import and export.
- * Version:              1.0.0
+ * Version:              1.0.1
  * Requires at least:    6.6
  * Requires PHP:         7.4
  * Requires Plugins:     woocommerce
@@ -21,7 +21,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'BWTS_VERSION', '1.0.0' );
+define( 'BWTS_VERSION', '1.0.1' );
 define( 'BWTS_FILE', __FILE__ );
 define( 'BWTS_DIR', plugin_dir_path( __FILE__ ) );
 define( 'BWTS_URL', plugin_dir_url( __FILE__ ) );
